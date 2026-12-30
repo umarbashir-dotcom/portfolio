@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <title>Umar Bashir</title>
+  <rect width="32" height="32" rx="7" fill="#10283f"/>
+  <g fill="none" stroke-width="3.2" stroke-linejoin="round">
+    <path stroke="#fff" d="M5 8v12a4 4 0 0 0 8 0V8"/>
+    <path stroke="#5eead4" d="M18 16h5a4 4 0 0 0 0-8h-5v16h5a4 4 0 0 0 0-8"/>
+  </g>
+</svg>
