@@ -16,9 +16,15 @@ Including another URLconf
 """
 
 from django.contrib import admin
-from django.urls import path,include
+from django.urls import include, path
+from django.views.generic import TemplateView
 
 urlpatterns = [
+    path(
+        "favicon.ico",
+        TemplateView.as_view(template_name="favicon.svg", content_type="image/svg+xml"),
+        name="favicon",
+    ),
     path("admin/", admin.site.urls),
     path("", include('home.urls')),
     path("contact/", include("contact.urls")),
